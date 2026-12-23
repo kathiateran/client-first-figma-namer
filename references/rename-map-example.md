@@ -6,6 +6,8 @@ Read-only audit of 340 layers (135 frames, 134 text, 36 rectangles, 26 vectors, 
 - Title-case words (`Hero text`, `Cover shelf`), `Type Name` prefixes (`Button Donate`, `Chip All`), slash icons (`icon/search`), content-as-name (`Cover The Global South’s Debt`), and ~55 default `Frame` layers.
 - Stale text layer names (a layer named `Research` now says "About Us").
 
+![Before and after layer names](../images/before-after-layers.png)
+
 ## Sections
 | id | old | new |
 |---|---|---|

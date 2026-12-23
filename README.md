@@ -4,6 +4,10 @@ A Claude skill that audits a Figma file and renames layers, components and varia
 
 It previews a rename map, asks for confirmation, keeps a reversible log, and renames only (no visual or structural changes).
 
+## Example
+
+![Before and after layer names](images/before-after-layers.png)
+
 ## Install
 Copy this folder into your Claude skills directory (or upload it as a skill), then ask:
 
