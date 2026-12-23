@@ -6,6 +6,8 @@ It previews a rename map, asks for confirmation, keeps a reversible log, and ren
 
 ## Example
 
+The example is a real client file: a landing page I redesigned for the Global Center for Climate Justice (GCCJ), renamed from ad hoc layer names to Client-First for Webflow handoff.
+
 ![Before and after layer names](images/before-after-layers.png)
 
 ## Install
