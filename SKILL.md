@@ -21,14 +21,14 @@ Renames a Figma file (layers, components, variable collections, variables) to Cl
 
 - **Sections**: `section_[identifier]`, e.g. `section_hero`, `section_footer`.
 - **Wrappers**: `page-wrapper` > `main-wrapper` > `section_*` > `container-large|medium|small`. Nav and footer sit outside `main-wrapper`.
-- **Custom elements**: `[group]_[element]`, general to specific, lowercase, hyphens inside words: `hero_title`, `footer_link`, `publication-card_image`.
+- **Custom elements**: `[group]_[element]`, general to specific, lowercase, hyphens inside words: `hero_title`, `footer_link`, `publication-card_image` (card root: `publication-card_component`).
 - **Component root**: `[group]_component` (only the root carries `component`).
 - **Utilities** have no underscore: `padding-global`, `text-size-medium`, `max-width-small`, `margin-top-large`.
 - **Variants** use `is-` : `button is-secondary`. In Figma layer names, write the base then combo: `button is-brand`.
 - **Figma components**: `Group / Identifier` in Title Case, e.g. `Global / Nav`, `Card / Publication`, `Form / Newsletter`.
 - **Interactions**: `Element [Action + State]`.
-- **Variables**: five V3 collections `Base`, `Theme`, `Typography`, `Layout`, `Sizes`. Groups in sentence case, variables lowercase-hyphenated. Primitives are named by value (`teal-600`); semantic tokens by role (`Background / primary`), never by color.
-- No abbreviations, no shorthand, no content-derived names (`Cover The Global South’s Debt` → `publications_card-image`).
+- **Variables**: five V3 collections `Base`, `Theme`, `Typography`, `Layout`, `Sizes`. Groups in sentence case, variables lowercase-hyphenated. Primitives are named by value (`teal-600`); semantic tokens by role (`Background/primary`), never by color. In variable names the slash makes a group, so write it with no spaces around it.
+- No abbreviations, no shorthand, no content-derived names (`Cover The Global South’s Debt` → `publication-card_image`).
 
 ## Guardrails
 

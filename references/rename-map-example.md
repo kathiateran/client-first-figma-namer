@@ -64,17 +64,17 @@ Read-only audit of 340 layers (135 frames, 134 text, 36 rectangles, 26 vectors, 
 | `color/teal` | `teal-600` (primitive, by value; shade is chosen from the hex) |
 | `color/paper` | `paper` |
 | Collection `Semantic` | `Theme` |
-| `bg/page` | `Background / primary` |
-| `bg/surface` | `Background / secondary` |
-| `bg/brand` | `Background / brand` |
-| `text/body` | `Text / primary` |
-| `text/heading` | `Text / heading` |
-| `text/inverse` | `Text / alternate` |
-| `action/primary-bg` | `Button / background` |
-| `border/default` | `Border / primary` |
+| `bg/page` | `Background/primary` |
+| `bg/surface` | `Background/secondary` |
+| `bg/brand` | `Background/brand` |
+| `text/body` | `Text/primary` |
+| `text/heading` | `Text/heading` |
+| `text/inverse` | `Text/alternate` |
+| `action/primary-bg` | `Button/background` |
+| `border/default` | `Border/primary` |
 | Collection `Layout` | `Layout` |
-| `space/16` | `Spacing / small` (the px-to-keyword scale must be confirmed with the user) |
-| `radius/md` | `Radius / medium` |
+| `space/16` | `Spacing/small` (the px-to-keyword scale must be confirmed with the user) |
+| `radius/md` | `Radius/medium` |
 
 Text styles (24) would become e.g. `Slide/Title` → `Heading / H1`, `Body/Default` → `Text / Regular`, `UI/Button` → `Text / Button`.
 

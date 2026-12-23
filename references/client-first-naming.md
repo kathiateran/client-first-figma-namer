@@ -39,7 +39,7 @@ Interactions: `Element [Action + State]`, e.g. `Sort Button Arrow [Rotate Open]`
 ## 3. Variables (V3 structure)
 
 Collections: **Base** (primitives), **Theme** (semantic color), **Typography**, **Layout** (spacing, section padding), **Sizes** (container, max width).
-- Groups: sentence case (`Background`, `Text`, `Border`, `Spacing`).
+- Groups: sentence case (`Background`, `Text`, `Border`, `Spacing`). In Figma the slash in a variable name creates the group, so write `Background/primary` with no spaces around the slash. (Component names keep the spaced `Group / Identifier` form.)
 - Variables: lowercase-hyphenated (`primary`, `secondary`, `heading-font-size`).
 - Don't repeat the group in the variable name.
 - Primitives are named by value (`teal-600`, `red-light`). Semantic variables are named by role, never by color.
@@ -55,7 +55,7 @@ Collections: **Base** (primitives), **Theme** (semantic color), **Typography**, 
 | `Frame` that is a grid or row | `[section]_grid` / `[section]_list` |
 | `Button X` | `button` (+ `is-secondary` etc.) with text `button_text` |
 | `Chip X`, `Tag X` | `[group]_chip`, `[group]_tag` |
-| `Publication card` | `publication_card` |
+| `Publication card` | `publication-card_component` (root); parts `publication-card_image`, `publication-card_title` |
 | `icon/arrow` | `icon-embed-small` / `[group]_icon` |
 | `Divider`, `Rule` | `[group]_divider` |
 | `Overlay`, `Tint`, `Legibility overlay` | `[group]_overlay` |
@@ -65,7 +65,7 @@ Collections: **Base** (primitives), **Theme** (semantic color), **Typography**, 
 ## 5. Assumptions (docs are silent)
 
 State these when you use them:
-1. **Spacing and size variable names.** Docs give no Figma variable pattern. Use the size keywords above (`Spacing / medium`).
+1. **Spacing and size variable names.** Docs give no Figma variable pattern. Use the size keywords above (`Spacing/medium`).
 2. **Text styles.** Docs give no Figma text-style mapping. Use `Heading / H1`, `Text / Medium`, matching `heading-style-h1`, `text-size-medium`.
 3. **Multi-word section identifiers.** Use hyphens: `section_featured-report`.
 4. **Variant property names.** Use `Style = Brand`, matching `is-brand`.
