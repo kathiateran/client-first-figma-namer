@@ -10,7 +10,7 @@ The example is a real client file: a landing page I redesigned for the Global Ce
 
 ![Before and after layer names](images/before-after-layers.png)
 
-The example comes from a real redesign proposal for the Global Center for Climate Justice website (a 340-layer Figma file). Run the skill on a file before handing it off to whoever will build it in Webflow, so the layer names already match the classes they'll create. See `references/rename-map-example.md` for the full dry run.
+Run the skill on a Figma file before handing it off to whoever will build it in Webflow, so the layer names already match the classes they'll create. The full dry run on this 340-layer file is in `references/rename-map-example.md`.
 
 ## Install
 Copy this folder into your Claude skills directory (or upload it as a skill), then ask:
